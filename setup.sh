@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
 # VPS One-Click Setup Script (Optimized for Hysteria 2 & VLESS-REALITY)
-# Repository: https://github.com/obace/hhhyyysa32
+# Repository: https://github.com/obace/vps-hy2-init
 # Features:
 #   - Non-interactive Debian/Ubuntu package update (with dpkg lock wait) & core tools
 #   - Idempotent 1GB Swap setup (container & Btrfs-safe, fallocate -> dd fallback)
