@@ -1,11 +1,11 @@
-# hhhyyysa32
+# vps-hy2-init
 
 面向 Debian / Ubuntu VPS 的一键初始化脚本，同时针对 **Hysteria 2 (QUIC/UDP)** 与 **VLESS + Vision + REALITY (TCP)** 节点场景进行了优化。
 
 ## 一键运行
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/obace/hhhyyysa32/main/setup.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/obace/vps-hy2-init/main/setup.sh)
 ```
 
 ### 可选参数
@@ -14,7 +14,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/obace/hhhyyysa32/main/setup.
 - `--no-swap`：跳过创建 1GB Swap
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/obace/hhhyyysa32/main/setup.sh) --reboot
+bash <(curl -fsSL https://raw.githubusercontent.com/obace/vps-hy2-init/main/setup.sh) --reboot
 ```
 
 ## 脚本内容与优化说明
